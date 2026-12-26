@@ -3402,23 +3402,22 @@ do
 					end
 
 					if func56() > 0 then
-						local result5 = func57()
+    local result5 = func57()
 
-						if (localPlayer:GetAttribute("Elite") and 50 or 40) <= result5 then
-							func62()
-							list2.finishFling()
+    if 50 <= result5 then
+        func62()
+        list2.finishFling()
 
-							if list2.killWhenFull and not list2.killFired and func15() == localPlayer then
-								list2.killFired = true
+        if list2.killWhenFull and not list2.killFired and func15() == localPlayer then
+            list2.killFired = true
 
-								task.spawn(function()
-									pcall(killAll)
-								end)
-							end
-						elseif flag49 and localPlayer.Character then
-							local num4 = func47(localPlayer)
-							local obj7 = num4 and func55()
-
+            task.spawn(function()
+                pcall(killAll)
+            end)
+        end
+    elseif flag49 and localPlayer.Character then
+        local num4 = func47(localPlayer)
+        local obj7 = num4 and func55()
 							if num4 and obj7 then
 								list2.sawCoins = true
 
